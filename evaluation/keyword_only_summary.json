@@ -1,0 +1,57 @@
+{
+  "mode": "keyword_only",
+  "corpus_size": 17,
+  "threshold": null,
+  "total_queries": 28,
+  "methods": {
+    "keyword": {
+      "overall": {
+        "answerable_n": 24,
+        "out_of_scope_n": 4,
+        "hit_at_1": 0.2083,
+        "hit_at_3": 0.2083,
+        "mrr_at_3": 0.2083,
+        "out_of_scope_abstained": 3,
+        "out_of_scope_abstention_rate": 0.75
+      },
+      "by_language": {
+        "en": {
+          "answerable_n": 6,
+          "out_of_scope_n": 1,
+          "hit_at_1": 0.8333,
+          "hit_at_3": 0.8333,
+          "mrr_at_3": 0.8333,
+          "out_of_scope_abstained": 0,
+          "out_of_scope_abstention_rate": 0
+        },
+        "hi": {
+          "answerable_n": 6,
+          "out_of_scope_n": 1,
+          "hit_at_1": 0,
+          "hit_at_3": 0,
+          "mrr_at_3": 0.0,
+          "out_of_scope_abstained": 1,
+          "out_of_scope_abstention_rate": 1
+        },
+        "mr": {
+          "answerable_n": 6,
+          "out_of_scope_n": 1,
+          "hit_at_1": 0,
+          "hit_at_3": 0,
+          "mrr_at_3": 0.0,
+          "out_of_scope_abstained": 1,
+          "out_of_scope_abstention_rate": 1
+        },
+        "te": {
+          "answerable_n": 6,
+          "out_of_scope_n": 1,
+          "hit_at_1": 0,
+          "hit_at_3": 0,
+          "mrr_at_3": 0.0,
+          "out_of_scope_abstained": 1,
+          "out_of_scope_abstention_rate": 1
+        }
+      }
+    }
+  }
+}

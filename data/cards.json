@@ -1,0 +1,172 @@
+[
+  {
+    "id": "S01",
+    "category": "General",
+    "title": "Screening when there are no symptoms",
+    "body": "Screening aims to identify possible cancer or precancer before a person notices symptoms. Early detection can improve opportunities for successful treatment.",
+    "source": "Indian Cancer Society: Cancer Screening",
+    "url": "https://www.indiancancersociety.org/what-do-we-do/detection",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "S02",
+    "category": "General",
+    "title": "An abnormal screening result is not a cancer diagnosis",
+    "body": "A screening finding may have a non-cancer cause. Further diagnostic assessment may be needed to establish whether cancer is present.",
+    "source": "US National Cancer Institute: Cancer Screening Overview",
+    "url": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "S03",
+    "category": "General",
+    "title": "Screening and diagnostic testing have different purposes",
+    "body": "Screening looks for possible disease in people without symptoms. Diagnostic investigations, such as tissue examination when indicated, help establish whether cancer is present.",
+    "source": "US National Cancer Institute: Cancer Screening Overview",
+    "url": "https://www.cancer.gov/about-cancer/screening/patient-screening-overview-pdq",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "S04",
+    "category": "India programme",
+    "title": "Where community cancer screening is available in India",
+    "body": "Ayushman Arogya Mandirs provide community-level screening for common cancers. Ask the local public health facility about available screening services.",
+    "source": "Government of India PIB: Screening for Common Cancers at Primary Healthcare Centres",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151169&lang=2&reg=48",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "S05",
+    "category": "India programme",
+    "title": "Age group in India’s public cancer screening programme",
+    "body": "India’s population-based programme offers screening for common cancers to adults over 30, with services depending on the cancer type and local programme. This is a programme description, not individual eligibility advice.",
+    "source": "Government of India PIB: Screening for Common Cancers at Primary Healthcare Centres",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151169&lang=2&reg=48",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "S06",
+    "category": "India programme",
+    "title": "Role of frontline health workers",
+    "body": "ASHAs and ANMs support prevention and screening services in communities through the public health system.",
+    "source": "Government of India PIB: Screening for Common Cancers at Primary Healthcare Centres",
+    "url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151169&lang=2&reg=48",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "S07",
+    "category": "India programme",
+    "title": "Common cancers covered by screening in India",
+    "body": "Breast, cervical and oral cancers are important targets of early detection efforts in India.",
+    "source": "IARC: Screening and early detection of common cancers in India",
+    "url": "https://www.iarc.who.int/reference/recommendations-for-screening-and-early-detection-of-common-cancers-in-india/",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "B01",
+    "category": "Breast",
+    "title": "Breast changes that need clinical assessment",
+    "body": "A new breast lump, changes in breast shape, skin dimpling or nipple changes warrant medical assessment. Some findings have causes other than cancer.",
+    "source": "WHO: Breast cancer",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "B02",
+    "category": "Breast",
+    "title": "A breast lump may be painless",
+    "body": "A breast lump can occur without pain. A new abnormal breast finding merits clinical evaluation even if it does not hurt.",
+    "source": "WHO: Breast cancer",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "B03",
+    "category": "Breast",
+    "title": "Early diagnosis versus breast screening",
+    "body": "Early diagnosis involves evaluating suspicious signs promptly. Screening refers to testing an apparently healthy population for changes before symptoms develop.",
+    "source": "WHO: Breast cancer",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/breast-cancer",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "C01",
+    "category": "Cervical",
+    "title": "HPV and cervical cancer",
+    "body": "Persistent infection with certain high-risk types of human papillomavirus (HPV) is the principal cause of cervical cancer.",
+    "source": "WHO: Cervical cancer",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "C02",
+    "category": "Cervical",
+    "title": "Cervical screening after HPV vaccination",
+    "body": "HPV vaccination reduces the risk of cervical cancer, but regular cervical screening remains important according to the applicable screening guidelines.",
+    "source": "WHO: Cervical cancer",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "C03",
+    "category": "Cervical",
+    "title": "Cervical precancer can be symptom-free",
+    "body": "Precancerous cervical changes frequently cause no noticeable symptoms. Regular screening can identify such changes before they progress.",
+    "source": "WHO: Cervical cancer",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "C04",
+    "category": "Cervical",
+    "title": "Unusual bleeding and cervical health",
+    "body": "Unusual vaginal bleeding, including bleeding after menopause or between periods, should be discussed with a healthcare professional. Symptoms alone do not establish a cancer diagnosis.",
+    "source": "WHO: Cervical cancer",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/cervical-cancer",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "O01",
+    "category": "Oral",
+    "title": "Tobacco and oral cancer risk",
+    "body": "Tobacco use and alcohol consumption are important risk factors for oral cancer. Reducing exposure is part of prevention.",
+    "source": "WHO: Oral health",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/oral-health",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "O02",
+    "category": "Oral",
+    "title": "Persistent mouth ulcer or red and white patches",
+    "body": "A mouth sore that does not heal, or an unexplained red or white patch in the mouth, should be assessed by a doctor or dentist. These changes can also have non-cancer causes.",
+    "source": "NHS: Symptoms of mouth cancer",
+    "url": "https://www.nhs.uk/conditions/mouth-cancer/symptoms/",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  },
+  {
+    "id": "O03",
+    "category": "Oral",
+    "title": "Who can assess an unusual mouth finding",
+    "body": "A dentist or doctor can evaluate a persistent mouth change and arrange further assessment if indicated. A referral does not confirm cancer.",
+    "source": "NHS: Symptoms of mouth cancer",
+    "url": "https://www.nhs.uk/conditions/mouth-cancer/symptoms/",
+    "language": "English",
+    "content_status": "Prototype paraphrase; not clinician reviewed"
+  }
+]

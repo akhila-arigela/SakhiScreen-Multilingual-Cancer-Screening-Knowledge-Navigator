@@ -1,0 +1,1 @@
+Place a genuine screenshot or short recording of a successful run here, and optionally a presentation. Do not capture API keys, email credentials, patient information, or fake model results. If API access ends, label the recording with the date and note that fresh live queries require valid Param 2 access.

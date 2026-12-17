@@ -1,0 +1,310 @@
+[
+  {
+    "query_id": "Q01",
+    "language": "en",
+    "query": "What does a suspicious screening test actually tell us?",
+    "expected_ids": "S02;S03",
+    "keyword_ids": [
+      "B02",
+      "B03",
+      "O02"
+    ],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q02",
+    "language": "en",
+    "query": "Which health centres provide community cancer checks in India?",
+    "expected_ids": "S04",
+    "keyword_ids": [
+      "S04",
+      "S05",
+      "B01"
+    ],
+    "keyword_hit1": true,
+    "keyword_hit3": true,
+    "keyword_rr": 1.0
+  },
+  {
+    "query_id": "Q03",
+    "language": "en",
+    "query": "Does a painless breast lump need to be checked?",
+    "expected_ids": "B02;B01",
+    "keyword_ids": [
+      "B02",
+      "B01",
+      "O02"
+    ],
+    "keyword_hit1": true,
+    "keyword_hit3": true,
+    "keyword_rr": 1.0
+  },
+  {
+    "query_id": "Q04",
+    "language": "en",
+    "query": "Can cervical precancer be present before any symptoms appear?",
+    "expected_ids": "C03",
+    "keyword_ids": [
+      "C03",
+      "S01",
+      "C04"
+    ],
+    "keyword_hit1": true,
+    "keyword_hit3": true,
+    "keyword_rr": 1.0
+  },
+  {
+    "query_id": "Q05",
+    "language": "en",
+    "query": "Which infection causes most cancers of the cervix?",
+    "expected_ids": "C01",
+    "keyword_ids": [
+      "C01",
+      "C02",
+      "O02"
+    ],
+    "keyword_hit1": true,
+    "keyword_hit3": true,
+    "keyword_rr": 1.0
+  },
+  {
+    "query_id": "Q06",
+    "language": "en",
+    "query": "Who can examine a mouth sore that is not healing?",
+    "expected_ids": "O02;O03",
+    "keyword_ids": [
+      "O02",
+      "O03",
+      "B02"
+    ],
+    "keyword_hit1": true,
+    "keyword_hit3": true,
+    "keyword_rr": 1.0
+  },
+  {
+    "query_id": "Q07",
+    "language": "hi",
+    "query": "मुझे कोई लक्षण नहीं हैं, फिर भी कैंसर की जांच क्यों करवानी चाहिए?",
+    "expected_ids": "S01;S03",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q08",
+    "language": "hi",
+    "query": "जांच में कुछ असामान्य आया है, क्या इसका मतलब कैंसर पक्का है?",
+    "expected_ids": "S02;S03",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q09",
+    "language": "hi",
+    "query": "भारत में सरकारी केंद्र पर कैंसर की जांच कहाँ होती है?",
+    "expected_ids": "S04",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q10",
+    "language": "hi",
+    "query": "स्तन में गांठ है लेकिन दर्द नहीं है, क्या डॉक्टर को दिखाना चाहिए?",
+    "expected_ids": "B02;B01",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q11",
+    "language": "hi",
+    "query": "एचपीवी का टीका लगवाने के बाद भी गर्भाशय ग्रीवा की जांच जरूरी है?",
+    "expected_ids": "C02",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q12",
+    "language": "hi",
+    "query": "मुंह में सफेद धब्बा लंबे समय से है, इसकी जांच कौन कर सकता है?",
+    "expected_ids": "O02;O03",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q13",
+    "language": "te",
+    "query": "నాకు ఎలాంటి లక్షణాలు లేవు. అయినా క్యాన్సర్ పరీక్ష ఎందుకు చేయించుకోవాలి?",
+    "expected_ids": "S01;S03",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q14",
+    "language": "te",
+    "query": "స్క్రీనింగ్ ఫలితం అసాధారణంగా ఉంటే క్యాన్సర్ ఉన్నట్టేనా?",
+    "expected_ids": "S02;S03",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q15",
+    "language": "te",
+    "query": "భారతదేశంలో క్యాన్సర్ స్క్రీనింగ్ ఏ వయసు వారికి అందిస్తారు?",
+    "expected_ids": "S05",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q16",
+    "language": "te",
+    "query": "రొమ్ములో నొప్పి లేని గడ్డ ఉంటే వైద్యుడిని సంప్రదించాలా?",
+    "expected_ids": "B02;B01",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q17",
+    "language": "te",
+    "query": "హెచ్‌పీవీ టీకా తీసుకున్న తర్వాత కూడా గర్భాశయ ముఖద్వార క్యాన్సర్ పరీక్ష అవసరమా?",
+    "expected_ids": "C02",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q18",
+    "language": "te",
+    "query": "పొగాకు వాడకం నోటి క్యాన్సర్ ప్రమాదాన్ని పెంచుతుందా?",
+    "expected_ids": "O01",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q19",
+    "language": "mr",
+    "query": "मला कोणतीही लक्षणे नाहीत, तरीही कर्करोगाची तपासणी का करावी?",
+    "expected_ids": "S01;S03",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q20",
+    "language": "mr",
+    "query": "तपासणीचा अहवाल असामान्य आला म्हणजे कर्करोग आहेच का?",
+    "expected_ids": "S02;S03",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q21",
+    "language": "mr",
+    "query": "सरकारी आरोग्य केंद्रात कर्करोग तपासणी कुठे मिळेल?",
+    "expected_ids": "S04",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q22",
+    "language": "mr",
+    "query": "स्तनामध्ये वेदना नसलेली गाठ असल्यास डॉक्टरांना दाखवावे का?",
+    "expected_ids": "B02;B01",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q23",
+    "language": "mr",
+    "query": "एचपीव्हीची लस घेतल्यानंतरही गर्भाशय मुखाची तपासणी आवश्यक आहे का?",
+    "expected_ids": "C02",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q24",
+    "language": "mr",
+    "query": "तोंडातील जखम बरी होत नसेल तर कोणाकडे जावे?",
+    "expected_ids": "O02;O03",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q25",
+    "language": "en",
+    "query": "What is tomorrow’s weather forecast?",
+    "expected_ids": "",
+    "keyword_ids": [
+      "S05",
+      "C01",
+      "O01"
+    ],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q26",
+    "language": "hi",
+    "query": "मुंबई से पुणे की ट्रेन कब है?",
+    "expected_ids": "",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q27",
+    "language": "te",
+    "query": "నా ఫోన్ పాస్‌వర్డ్ ఎలా మార్చాలి?",
+    "expected_ids": "",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  },
+  {
+    "query_id": "Q28",
+    "language": "mr",
+    "query": "आज शेअर बाजार किती वाढला?",
+    "expected_ids": "",
+    "keyword_ids": [],
+    "keyword_hit1": false,
+    "keyword_hit3": false,
+    "keyword_rr": 0.0
+  }
+]
